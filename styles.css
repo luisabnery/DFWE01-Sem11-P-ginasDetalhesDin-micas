@@ -1,0 +1,120 @@
+* { 
+    box-sizing: border-box; margin: 0; padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.controls input,
+.controls select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.controls button {
+  padding: 8px 16px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.controls button:hover { background: #0056b3; }
+
+#product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: box-shadow 0.2s;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.card-price {
+  color: #007bff;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.card-category {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.card button {
+  margin: 4px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-details { background: #28a745; color: white; }
+.btn-highlight { background: #ffc107; color: #333; }
+
+.highlight {
+  border: 2px solid #ffc107 !important;
+  box-shadow: 0 0 12px rgba(255,193,7,0.6) !important;
+  background: #fffbe6 !important;
+}
+
+#product-details {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 24px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#product-details h2 { margin-bottom: 10px; }
+#product-details p { margin-bottom: 8px; color: #444; }
+.em-estoque { color: green; font-weight: bold; }
+.sem-estoque { color: red; font-weight: bold; }
