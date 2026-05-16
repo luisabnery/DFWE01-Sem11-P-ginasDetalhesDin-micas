@@ -1,0 +1,1 @@
+# DFWE01-Sem11-P-ginasDetalhesDin-micas
